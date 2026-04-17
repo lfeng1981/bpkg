@@ -1,0 +1,15 @@
+{
+    "name": "bpkg",
+    "version": "0.10.0-alpha",
+    "ports_dir": "./ports",
+    "build_dir": "./build",
+    "install_dir": "./install",
+    "download_dir": "./downloads",
+    "cache_dir": "./.cache",
+    "pkg_dir": "./packages",
+    "log_level": "info",
+    "timeout": "10",
+    "retries": "3",
+    "concurrency": "4",
+    "build_tools_dir": "./build_tools/cmake"
+}

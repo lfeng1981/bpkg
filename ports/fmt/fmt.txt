@@ -1,0 +1,1 @@
+https://github.com/fmtlib/fmt/releases/tag/12.1.0/fmt-12.1.0.zip
